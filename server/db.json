@@ -1,0 +1,54 @@
+{
+  "contacts": [
+    {
+      "id": 1,
+      "name": "Alex Johnson",
+      "phone": "+1 234 567 8900",
+      "tags": [
+        "VIP",
+        "React"
+      ],
+      "status": "Opted-In"
+    },
+    {
+      "id": 2,
+      "name": "Sarah Lee",
+      "phone": "+1 987 654 3210",
+      "tags": [
+        "Lead"
+      ],
+      "status": "Opted-In"
+    },
+    {
+      "id": 3,
+      "name": "Michael Chen",
+      "phone": "+44 7911 123456",
+      "tags": [
+        "Website"
+      ],
+      "status": "Opted-Out"
+    },
+    {
+      "id": 4,
+      "name": "Emma Davis",
+      "phone": "+61 412 345 678",
+      "tags": [
+        "VIP"
+      ],
+      "status": "Opted-In"
+    },
+    {
+      "id": 5,
+      "name": "David Smith",
+      "phone": "+1 555 123 4567",
+      "tags": [
+        "New"
+      ],
+      "status": "Pending"
+    }
+  ],
+  "metrics": {
+    "totalBroadcasts": 2,
+    "totalSent": 6
+  }
+}
